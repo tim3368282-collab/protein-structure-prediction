@@ -255,7 +255,10 @@ train_idx, val_idx = train_test_split(
 Training Set	572
 Validation Set	64
 Total	636
+```
+
 5.2 訓練參數
+```text
 訓練項目	設定
 Epochs	35
 Batch Size	2
