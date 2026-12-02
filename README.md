@@ -1,4 +1,4 @@
-MiniFold：基於 ResNet 的蛋白質距離預測模型
+MiniFold-based Protein Distance Prediction：基於 ResNet 的蛋白質距離預測模型
 
 1. 專案介紹（Project Overview）
 
