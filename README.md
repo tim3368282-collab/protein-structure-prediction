@@ -108,7 +108,9 @@ def wider(seq, l=200, n=20):
 特徵包含：
 
 20 個胺基酸 PSSM 配對平均值
+
 1 個 PSSM 配對乘積特徵
+
 1 個殘基位置關係特徵
 
 總共產生 22 個 Feature Channels。
