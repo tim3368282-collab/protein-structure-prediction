@@ -8,9 +8,9 @@ MiniFold-based Protein Distance Prediction：基於 ResNet 的蛋白質距離預
 
 透過 Feature Engineering 將蛋白質序列轉換成二維特徵矩陣，再利用深度學習模型學習殘基之間的距離關係。
 
-```text
-本專案主要包含：
 
+本專案主要包含：
+```text
 蛋白質資料集讀取與前處理
 胺基酸序列特徵工程
 PSSM 特徵擷取
@@ -21,11 +21,12 @@ Training / Validation Accuracy 與 Loss 分析
 Ground Truth 與 Prediction 比較
 預測矩陣對稱性分析
 分類效能評估與視覺化
+```
 專案參考來源
+```text
 原始 MiniFold Repository：https://github.com/hypnopump/MiniFold
 訓練環境：Kaggle Notebook
 模型權重：best.weights.h5
-
 ```
 
 2. 資料集介紹（Dataset Preparation）
