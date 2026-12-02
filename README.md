@@ -53,7 +53,6 @@ Total Proteins	636
 資料集成功載入，共取得 636 筆蛋白質資料。
 
 每筆資料包含：
-
 Protein ID：蛋白質識別名稱
 Sequence：胺基酸序列
 PSSM：位置特異性評分矩陣
