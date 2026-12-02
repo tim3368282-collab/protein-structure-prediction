@@ -615,28 +615,7 @@ Prediction Symmetry	60.00%
 
 17. 參考資料（References）
 ```text
-MiniFold Original Repository
-TensorFlow 官方文件
-Keras 官方文件
-NumPy 官方文件
-Scikit-learn 官方文件
+MiniFold：https://github.com/hypnopump/MiniFold
 
-專案名稱： MiniFold Protein Distance Prediction
-
-模型架構： ResNet V2 (Depth 28)
-
-訓練資料： 636 Proteins
-
-輸入特徵： Amino Acid Sequence + PSSM
-
-輸入維度： 200 × 200 × 42
-
-輸出維度： 200 × 200 × 7
-
-訓練 Epochs： 35
-
-模型權重： best.weights.h5
-
-開發環境： Kaggle Notebook / Python / TensorFlow / Keras
 ```
 
