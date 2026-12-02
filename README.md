@@ -616,6 +616,5 @@ Prediction Symmetry	60.00%
 17. 參考資料（References）
 ```text
 MiniFold：https://github.com/hypnopump/MiniFold
-
 ```
 
